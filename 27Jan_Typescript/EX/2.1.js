@@ -1,0 +1,22 @@
+(function () {
+    var button = document.querySelector('.button');
+    var input = document.querySelector('.form-control');
+    var messenger = document.querySelector('.messenger');
+    button.addEventListener('click', handleButtonClick);
+    var name = 'John';
+    console.log(name);
+    var age = 18;
+    console.log(age);
+    var siblings = ['Lisa', 'Anna', 'Wili'];
+    console.log(siblings);
+    var attributes = { legs: 2, hands: 2, happy: true };
+    console.log(attributes);
+    function handleButtonClick() {
+        if (input.value.length === 0) {
+            alert('Please enter your name');
+            return;
+        }
+        // Update messanger 
+        messenger.innerHTML = 'Hello, ' + input.value;
+    }
+})();

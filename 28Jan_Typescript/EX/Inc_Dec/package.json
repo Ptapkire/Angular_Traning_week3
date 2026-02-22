@@ -1,0 +1,12 @@
+{
+  "name": "inc_dec",
+  "version": "1.0.0",
+  "description": "",
+  "main": "3.2.js",
+  "scripts": {
+    "start": "tsc 3.2.ts -w -t es5 & serve --port 5000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

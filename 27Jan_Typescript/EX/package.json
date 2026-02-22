@@ -1,0 +1,12 @@
+{
+  "name": "27jan_typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "2.1.js",
+  "scripts": {
+    "scripts": {"start": "tsc 2.1.ts -w & serve"}
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

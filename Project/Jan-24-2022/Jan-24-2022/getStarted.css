@@ -1,0 +1,85 @@
+
+  .card {
+    display: flex;
+    height: 150px;
+    width: 420px;
+    background-color: #f9f7fc;
+    border-radius: 10px;
+    box-shadow: -1rem 0 3rem #2d3246;
+  /*   margin-left: -50px; */
+    transition: 0.4s ease-out;
+    position: relative;
+    left: 650px;
+    bottom: 250px;
+  }
+  
+  /*.card:not(:first-child) {
+      margin-left: -50px;
+  }*/
+  
+  .card:hover {
+    transform: translateY(-20px);
+    transition: 0.4s ease-out;
+  }
+  
+ /*.card:hover ~ .card {
+    position: relative;
+    left: 50px;
+    transition: 0.4s ease-out;
+  } */
+  
+  .title {
+    color: rgb(5, 5, 5);
+    font-weight: 200;
+    font-size:120%;
+    position: absolute;
+    left: 75px;
+    top: 20px;
+  }
+
+  input[type="email"] {
+    width: 65%;
+    padding: 0.5em 0.7%;
+    margin-top: 0.4em;
+    font-size: 1em;
+    color: #eee;
+    border: none;
+    background-color: #eee;
+    -webkit-border-radius: 4px;
+    -moz-border-radius: 4px;
+    -o-border-radius: 4px;
+    border-radius: 4px;
+}
+
+a {
+    text-align: center;
+    width: 130px;
+    height: 40px;
+    margin: 7px;
+}
+
+body {
+    
+    color: #f7f6fd;
+    font-family: sans-serif;
+    font-size: 18px;
+}
+
+h6{
+    color: gray;
+}
+
+
+.icon{
+  
+    width: 50px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    max-width: none;
+    
+}
+    
+  
+ 
+ 
